@@ -171,8 +171,9 @@
     Futures investors often trade several products from one margin account, and daily marking to market turns a loss in one product into an immediate loss of funds for all of them. Using 2019–2020 position records from a Chinese futures brokerage, I measure the mark-to-market gains and losses that an account's previous-day positions incur at the next settlement and estimate how gains and losses on other products change the account's position in a given product. Losses on other products lead investors to cut and close positions. The response is present in accounts whose margin constraint does not bind and is as strong for losses from unrelated sectors and weakly correlated products as for losses from related ones. The additional response of constrained accounts has the expected sign but is imprecise. Gains have weaker effects, confined to correlated products, and raise the probability of opening new products. I then calibrate the strength of this profit-and-loss feedback in a three-product agent-based model by indirect inference and compare pooled accounts with accounts segregated by product. Pooling cuts liquidations in the shocked product by more than it adds in other products, and leaves other products' prices essentially unchanged. The calibrated feedback produces a large but short-lived cross-product position cut with no detectable price effect, and lowers margin use in calm periods. Cross-product position cuts in the data come mainly from investors' own responses. Cross-product forced liquidations arise only through pooled funds, which on net prevent far more liquidations than they transmit.
   links: {}
 
+# 2026-12-03 隐藏：论文16 已删除，不再处理
 - id: "ai-college-majors"
-  show: true
+  show: false
   group: "working"
   order: 1
   lang: "en"
@@ -187,14 +188,13 @@
     Generative artificial intelligence can perform many tasks done by college-educated workers, and students choosing a field of study may anticipate this. This study examines how demand for college majors in China changed after the release of ChatGPT, using programme-level admission cutoffs from the national college entrance examination (gaokao) in three provinces that admit students by "major and institution". The data cover about 98,000 programmes and 338,000 programme-year observations from 2020 to 2026. Majors with different exposure to large language models are compared within the same institution and year. Contrary to the expectation that students would avoid exposed fields, the admission thresholds of more exposed majors rose relative to those of less exposed majors at the same institution: a one-standard-deviation increase in exposure is associated with a 5 per cent decline in the cutoff rank, that is, a more selective entry threshold. The pattern holds for three exposure measures, including one constructed before ChatGPT, in each province, in both STEM and other fields, and when computer science and electronics are excluded. Exposed majors were already gaining ground before 2023, but the 2023 admission round shows a discrete shift of about 2.3 per cent per standard deviation beyond the pre-existing trend. Planned enrolment in exposed majors also expanded. In the first four admission cycles after ChatGPT, there is no evidence that Chinese applicants fled majors exposed to generative AI; if anything, they moved towards them.
   links: {}
 
+# 2026-12-03 改为工作论文
 - id: "genai-back-office"
   show: true
-  group: "review"
-  stage: "review"
+  group: "working"
   order: 1
   lang: "en"
   authors: [cheng, pan]
-  venue: "Economic Modelling"
   tags: [ai]
   title_en: "Generative AI Adoption and Back-Office Employment: Early Evidence from Chinese Listed Firms"
   summary_en: |
@@ -306,8 +306,9 @@
     子女类专项附加扣除须由纳税人申报才能享受，已有微观模拟却普遍假定合格者足额扣除。本文基于中国家庭金融调查2023年和2025年数据，按子女年龄与工资反推的应纳税所得额识别合格家庭，测算其未申报并模拟减税归宿。合格家庭从未申报的比例约为45%。按工资推算，这些家庭的主纳税人都应缴税，但自报去年缴税的仅占约三成，自报零税占两成多，其余近半数未作有效回答。自报缴税家庭约五分之一从未申报，集中于3%税率档和低学历者，与可得减税额关系较弱；自报零税家庭从未申报超六成。有效回答者中，无劳动合同、个体就业和乡村者自报零税均超六成，不在代扣代缴范围者申报与否都无当期减税。只给调查中报告申报过的家庭计入扣除，减税约为足额申报时的七成（64%—79%）；未申报者工资低于申报者，余下减税更集中于高工资者。假定足额申报的模拟可能高估减税规模、低估其集中程度。
   links: {}
 
+# 2026-12-03 隐藏：论文7 已终止单独成文
 - id: "housing-space-durables"
-  show: true
+  show: false
   group: "working"
   order: 7
   lang: "zh"
@@ -325,8 +326,9 @@
     收入增长和耐用品以旧换新补贴能够提高家庭购置耐用品的能力，却不会直接扩大设备摆放和使用所需的住房空间。本文使用2021年、2023年和2025年中国家庭金融调查数据，以城镇产权自住家庭为样本，考察住房面积、家庭收入与厨卫大件、大件家电和空气调节与处理设备配置之间的关系。研究发现，住房面积与耐用品存量价值之间的正向关系随家庭收入提高而增强，收入第90百分位家庭的面积边际效应约为第20百分位家庭的1.67倍。按样本均值换算，住房面积每高出10%，收入第20和第90百分位家庭的耐用品存量价值分别高出约1.7%和2.9%。这一关系集中体现在已拥有相应设备家庭的配置水平上，在家庭是否拥有相应设备上没有稳定体现。独立厨房和独立卫生间与厨卫大件的配置价值相联系，房间数与空气调节设备的配置价值相联系，一线及新一线城市中的关系更强。研究表明，在基础家电普及以后，收入增长能否转化为耐用品配置升级，与住房空间密切相关。
   links: {}
 
+# 2026-12-03 隐藏：论文4 已废止
 - id: "systemic-risk-review"
-  show: true
+  show: false
   group: "working"
   order: 8
   lang: "zh"
