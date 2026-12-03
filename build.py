@@ -278,6 +278,24 @@ def build_site(env, profile, pubs):
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
 
 
+def render_cv_version(env, profile, pubs, private, photo, v, updated):
+    """Render one job-specific Chinese CV version, applying version-only work/extra_pubs overrides."""
+    p_v = dict(profile, work=v["work"]) if v.get("work") else profile
+    extra = v.get("extra_pubs", [])
+    if extra:
+        existing = {q["id"] for q in pubs}
+        for e in extra:
+            assert all(k in profile["people"] for k in e["authors"]), e["id"]
+            assert e["id"] not in existing, e["id"]
+        groups_v = grouped(pubs + extra)
+    else:
+        groups_v = grouped(pubs)
+    return env.get_template("cv_zh.html").render(
+        lang="zh", L=LABELS["zh"], P=p_v, groups=groups_v,
+        X=private, full=True, photo=photo, updated=updated, V=v,
+    )
+
+
 def build_cvs(env, profile, pubs, private):
     """Write CV HTML files; return list of (html_path, pdf_path)."""
     BUILD.mkdir(exist_ok=True)
@@ -302,11 +320,10 @@ def build_cvs(env, profile, pubs, private):
         path = BUILD / f"cv_{lang}{'_full' if full else ''}.html"
         path.write_text(html, encoding="utf-8")
         jobs.append((path, pdf))
-    # job-specific Chinese versions (summary, teaching line and section order) live in private.yaml
+    # job-specific Chinese versions (including optional work / extra_pubs overrides in private.yaml)
+    zh_updated = today_str("zh")
     for v in private.get("cv_versions", []):
-        html = env.get_template("cv_zh.html").render(lang="zh", L=LABELS["zh"], P=profile, groups=groups,
-                                                     X=private, full=True, photo=photo,
-                                                     updated=today_str("zh"), V=v)
+        html = render_cv_version(env, profile, pubs, private, photo, v, zh_updated)
         path = BUILD / f"cv_zh_{v['key']}.html"
         path.write_text(html, encoding="utf-8")
         jobs.append((path, PRIVATE / "out" / v["file"]))

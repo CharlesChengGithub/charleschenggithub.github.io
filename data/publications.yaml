@@ -194,7 +194,7 @@
   order: 1
   lang: "en"
   authors: [cheng, pan]
-  venue: "China Economic Review"
+  venue: "Economic Modelling"
   tags: [ai]
   title_en: "Generative AI Adoption and Back-Office Employment: Early Evidence from Chinese Listed Firms"
   summary_en: |
@@ -284,6 +284,26 @@
     利用中国家庭金融调查 2025 年数据发现，近八成以旧换新补贴流向了没有补贴也会发生的购买，每 1 元补贴约对应 1.05 元原本不会发生的购买，远低于按销售额计算的约 5.9 元；领取环节的门槛使老年、农村家庭领取较少。
   abstract_zh: |
     消费品以旧换新是近年来提振消费的重要政策，但官方统计的“带动销售额”并不等同于补贴创造的新增消费。本文利用中国家庭金融调查2025年数据中家庭对补贴领取、补贴金额以及“若没有补贴当年是否仍会购买”的直接回答，从效率与公平两个维度评估2024—2025年家电与数码产品补贴。研究发现：第一，按补贴金额计算，近八成补贴流向了没有补贴也会在当年发生的购买；每1元补贴约对应1.05元原本不会发生的购买，扣除补贴本身后约为0.84元，远低于按销售额计算的约5.9元。由此反推的隐含需求价格弹性约为1.3，高比例的“意外之财”源于普惠式补贴覆盖了全部购买者，而非补贴没有改变购买行为。第二，补贴率越高，家庭越可能报告补贴改变了购买决策，自报反事实呈现与理论预测相符的剂量反应。第三，补贴绝对额偏向高收入家庭，但相对于收入呈累进分布；高低收入家庭补贴差距的近一半来自购买之后的领取环节，老年、农村和不使用移动支付的家庭领取率较低。第四，收入最高的家庭领取补贴最多，其购买受补贴的影响却最小；流动性受约束的家庭更可能因补贴而购买，领取率却低约11个百分点。研究表明，降低领取门槛并向流动性受约束和中低收入家庭倾斜，有望同时提升补贴的效率与公平。
+  links: {}
+
+- id: "unclaimed-child-deductions"
+  show: true
+  group: "review"
+  stage: "review"
+  order: 9
+  lang: "zh"
+  authors: [cheng, zhang]
+  venue: {en: "Taxation Research", zh: "税务研究"}
+  tags: []
+  title_en: "Unclaimed Child Deductions in China's Individual Income Tax: Measurement and Incidence"
+  title_en_translated: true
+  title_zh: "子女类专项附加扣除的“应享未享”：测量与归宿"
+  summary_en: |
+    Using the 2023 and 2025 waves of the China Household Finance Survey, we find that about 45% of eligible households have never claimed child-related income tax deductions; among self-reported taxpayers, non-claiming is roughly one-fifth and concentrated in the 3% tax bracket and lower-education groups. Accounting for non-claiming lowers aggregate tax relief to roughly 70% (64%–79%) of the full-take-up benchmark and concentrates the remaining relief further among high-wage earners.
+  summary_zh: |
+    利用中国家庭金融调查 2023 年和 2025 年数据发现，合格家庭从未申报子女类专项附加扣除的比例约为 45%，自报缴税家庭中约为五分之一且集中于 3% 税率档和低学历者。按调查申报情景计算，减税约为足额申报时的七成（64%—79%），余下减税更集中于高工资者。
+  abstract_zh: |
+    子女类专项附加扣除须由纳税人申报才能享受，已有微观模拟却普遍假定合格者足额扣除。本文基于中国家庭金融调查2023年和2025年数据，按子女年龄与工资反推的应纳税所得额识别合格家庭，测算其未申报并模拟减税归宿。合格家庭从未申报的比例约为45%。按工资推算，这些家庭的主纳税人都应缴税，但自报去年缴税的仅占约三成，自报零税占两成多，其余近半数未作有效回答。自报缴税家庭约五分之一从未申报，集中于3%税率档和低学历者，与可得减税额关系较弱；自报零税家庭从未申报超六成。有效回答者中，无劳动合同、个体就业和乡村者自报零税均超六成，不在代扣代缴范围者申报与否都无当期减税。只给调查中报告申报过的家庭计入扣除，减税约为足额申报时的七成（64%—79%）；未申报者工资低于申报者，余下减税更集中于高工资者。假定足额申报的模拟可能高估减税规模、低估其集中程度。
   links: {}
 
 - id: "housing-space-durables"

@@ -1,83 +1,52 @@
-# 个人学术主页与简历
+# 个人学术主页与简历（charleschenggithub.github.io）
 
-一份数据，同时生成中英文网站和中英文简历。
+单一数据源，同时生成中英文学术主页、公开版中英文简历与 `../cv_private/out/` 下的私密/定制投递版简历。
 
-```
-data/profile.yaml        个人信息（公开）：教育、研究方向、简介、技能
-data/publications.yaml   论文与著作（公开）：题目、状态、署名、概要、摘要
-templates/               网页和简历模板
-assets/                  样式表；照片也放这里
-build.py                 构建脚本
-docs/                    构建结果，网站就是这个文件夹（不要手改，每次构建会覆盖）
-../cv_private/           私密信息和应聘版简历，不在本文件夹内，不会被推送
-```
-
-## 日常更新
-
-1. 改数据：论文状态变了，只改 `data/publications.yaml` 里那一条的 `group` / `stage` / `venue`；个人信息改 `data/profile.yaml`；电话、出生年月、推荐人改 `../cv_private/private.yaml`。
-2. 构建：
-
-```bash
-python3 build.py
+```text
+data/profile.yaml        个人信息（公开）：教育、研究方向、简介、项目、开源软件、可承担课程
+data/publications.yaml   论文与著作（公开，严禁写入论文 12）
+templates/               网页与简历模板（site.html / cv_en.html / cv_zh.html）
+assets/                  样式表与 4:5 肖像照 photo.jpg
+build.py                 统一构建脚本（同时读取 ../cv_private/private.yaml 全部 cv_versions）
+docs/                    GitHub Pages 发布目录（main 分支 /docs，每次构建覆盖，勿手改）
+../cv_private/           私密信息与投递版简历，位于 Git 仓库之外，绝不会被推送
 ```
 
-3. 看结果：终端最后会列出所有还没填的 `[待填]` / `[待确认]`；网页和 PDF 里这些地方是黄色高亮。
+## 日常更新与构建
 
-生成的文件：
+1. **改数据**：
+   - 论文状态变化：改 `data/publications.yaml` 对应条目的 `group` / `stage` / `venue`（出版后补 `year`/`volume`/`pages`/`doi`；网页与简历仅显示“期刊, 年份”）。
+   - 个人信息或简介变化：改 `data/profile.yaml`。
+   - 手机号、出生年月、各岗位定制版本（`cv_versions`：`benke`/`gaozhi`/`jiaoyisuo` 及交易所版专属 `work`/`extra_pubs` 覆写）：改 `../cv_private/private.yaml`。
+2. **统一构建**（在本目录运行）：
+   ```bash
+   ~/.venvs/research-tools/bin/python build.py
+   ```
+   - `build.py` 会通过 `render_cv_version()` 完整应用 `private.yaml` 中每个定制版本的 `order`、`summary_zh`、`teaching_zh`、`work` 与 `extra_pubs`（如交易所版的论文 12），**不会**覆盖破坏定制简历；同时确保公开 `docs/` 与通用学术简历严格隔离、绝不包含任何私密信息或论文 12。
+   - 如只需重编某一个定制版并同步复制到投递目录，可调用 `../cv_private/build_one.py`（复用同一渲染函数）：
+     ```bash
+     ~/.venvs/research-tools/bin/python ../cv_private/build_one.py "$PWD" jiaoyisuo <目标PDF路径>
+     ```
+3. **检查与发布**：
+   - 确认终端输出 `No [待填]/[待确认] markers left.`，且 `docs/` 无私密信息与论文 12。
+   - 提交推送：`git add data templates assets README.md docs && git commit -m "<简述>" && git push`（线上地址：https://charleschenggithub.github.io）。
 
-| 文件 | 用途 |
-|---|---|
-| `docs/index.html`、`docs/zh/index.html` | 英文、中文主页 |
-| `docs/cv/Chao_Cheng_CV.pdf` | 英文简历（公开版，网站上可下载） |
-| `docs/cv/Chao_Cheng_CV_zh.pdf` | 中文简历（公开版，不含电话、出生年月、推荐人） |
-| `../cv_private/out/Chao_Cheng_CV_full.pdf` | 英文简历（含电话、推荐人），投递用 |
-| `../cv_private/out/程超_简历_应聘版.pdf` | 中文简历（含基本信息、照片、推荐人），投递用 |
+## 产出清单
 
-本地预览网站：
+| 文件 | 用途 | 照片 | 论文 12 |
+|---|---|---|---|
+| `docs/index.html`、`docs/zh/index.html` | 英文、中文主页 | 有 | 不含 |
+| `docs/cv/Chao_Cheng_CV.pdf` | 英文公开版简历 | 无 | 不含 |
+| `docs/cv/Chao_Cheng_CV_zh.pdf` | 中文公开版简历（不含电话与基本信息栏） | 有 | 不含 |
+| `../cv_private/out/Chao_Cheng_CV_full.pdf` | 英文投递版简历（含电话） | 无 | 不含 |
+| `../cv_private/out/程超_简历_应聘版.pdf` | 中文通用应聘版 | 有 | 不含 |
+| `../cv_private/out/程超_简历_应用型本科版.pdf` | 中文应用型本科定制版 | 有 | 不含 |
+| `../cv_private/out/程超_简历_高职版.pdf` | 中文高职定制版 | 有 | 不含 |
+| `../cv_private/out/程超_简历_交易所版.pdf` | 中文交易所定制版（含 `extra_pubs` 与定制工作经历） | 有 | **含** |
 
-```bash
-python3 -m http.server 8765 --directory docs
-```
+## 本地预览与技术说明
 
-然后浏览器打开 http://localhost:8765 。
-
-## 照片
-
-照片是 `assets/photo.jpg`（480×600，由原图裁成 4:5 并压缩）。换照片时覆盖这个文件，重新构建即可。网站和中文应聘版简历都用它；英文简历按惯例不放照片。
-
-## 上线（需要本人登录 GitHub）
-
-上线前先确认终端里列出的待填项只出现在 `cv_private` 的应聘版里（公开文件里不能有）。
-
-1. 第一次需要登录（会打开浏览器授权，只做一次）：
-
-```bash
-gh auth login --hostname github.com --git-protocol https --web
-```
-
-2. 在本文件夹里建仓库并推送（仓库名必须是 `charleschenggithub.github.io`）：
-
-```bash
-git init -b main && git add . && git commit -m "Initial site"
-```
-
-```bash
-gh repo create charleschenggithub.github.io --public --source=. --push
-```
-
-3. 开启 GitHub Pages，指定从 `main` 分支的 `/docs` 文件夹发布：
-
-```bash
-gh api -X POST repos/CharlesChengGithub/charleschenggithub.github.io/pages -f "source[branch]=main" -f "source[path]=/docs"
-```
-
-几分钟后访问 https://charleschenggithub.github.io 。
-
-以后每次更新：`python3 build.py`，然后 `git add . && git commit -m "Update" && git push`。
-
-## 说明
-
-- 网页只用系统字体，不加载任何境外资源（谷歌字体、CDN 脚本等），在国内打开不会卡在字体上。但 github.io 本身在国内偶尔访问不稳定，投递时以 PDF 简历为主，网址作为补充。
-- 中文页面：中文稿显示中文题目和摘要；英文稿保留英文题目，没有对应中文摘要的显示英文摘要。
-- 英文页面：中文稿显示英文译名并注明 "(in Chinese)"。
-- `show: false` 的条目（目前是两个在研项目）不显示，改成 `true` 即可出现在网站和简历上。
+- 本地预览：`python3 -m http.server 8765 --directory docs` → 打开 http://localhost:8765 。
+- 仅使用系统字体，零境外 CDN 依赖；中文简历采用黑体避免 Chrome PDF 映射康熙部首乱码。
+- 更换肖像照只需覆盖 `assets/photo.jpg`（480×600，4:5）并重跑 `build.py`。
+- `show: false` 条目不展示，改为 `true` 即上线。
