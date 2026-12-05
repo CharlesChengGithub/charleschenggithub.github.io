@@ -71,12 +71,10 @@
 
 - id: "algorithmic-collusion"
   show: true
-  group: "review"
-  stage: "review"
+  group: "working"
   order: 2
   lang: "en"
   authors: [cheng]
-  venue: "Computational Economics"
   tags: [ai, computational]
   title_en: "Do Below-Cost Sales Bans Facilitate Algorithmic Collusion? Price Floors, Learning and Cost-Based Regulation"
   summary_en: |
