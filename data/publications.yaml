@@ -186,21 +186,23 @@
     Generative artificial intelligence can perform many tasks done by college-educated workers, and students choosing a field of study may anticipate this. This study examines how demand for college majors in China changed after the release of ChatGPT, using programme-level admission cutoffs from the national college entrance examination (gaokao) in three provinces that admit students by "major and institution". The data cover about 98,000 programmes and 338,000 programme-year observations from 2020 to 2026. Majors with different exposure to large language models are compared within the same institution and year. Contrary to the expectation that students would avoid exposed fields, the admission thresholds of more exposed majors rose relative to those of less exposed majors at the same institution: a one-standard-deviation increase in exposure is associated with a 5 per cent decline in the cutoff rank, that is, a more selective entry threshold. The pattern holds for three exposure measures, including one constructed before ChatGPT, in each province, in both STEM and other fields, and when computer science and electronics are excluded. Exposed majors were already gaining ground before 2023, but the 2023 admission round shows a discrete shift of about 2.3 per cent per standard deviation beyond the pre-existing trend. Planned enrolment in exposed majors also expanded. In the first four admission cycles after ChatGPT, there is no evidence that Chinese applicants fled majors exposed to generative AI; if anything, they moved towards them.
   links: {}
 
-# 2026-12-03 改为工作论文
+# 2026-12-04 投出 Telecommunications Policy（JTPO-D-26-03395），按 v5 投稿版更新题目与摘要
 - id: "genai-back-office"
   show: true
-  group: "working"
-  order: 1
+  group: "review"
+  stage: "review"
+  order: 2
   lang: "en"
   authors: [cheng, pan]
+  venue: "Telecommunications Policy"
   tags: [ai]
-  title_en: "Generative AI Adoption and Back-Office Employment: Early Evidence from Chinese Listed Firms"
+  title_en: "Mentions, Products, or Internal Use? Generative AI Deployment and Functional Workforce Structure in Chinese Listed Firms"
   summary_en: |
-    Chinese listed firms that first disclosed internal use of generative AI in 2025 did not reduce the share or number of finance and administrative staff in the first year. Firms deploy the technology mainly in production and R&D, not in back-office work.
+    Of 2,418 Chinese listed firms that mention generative AI in their annual reports, only 611 describe using it internally, mostly in production, R&D and marketing. Verified adopters show no decline in finance or administrative staff shares; the decline that keyword measures attribute to AI appears among firms that mention it without reporting use.
   summary_zh: |
-    2025 年首次披露内部使用生成式 AI 的上市公司，当年财务人员和行政人员的占比与人数都没有下降。企业主要把这项技术用于生产和研发，而不是后台事务。
+    在年报中提及生成式 AI 的 2,418 家上市公司里，只有 611 家描述了内部使用，且主要用于生产、研发和营销。核验过的采用者财务与行政人员占比没有下降；关键词口径测到的行政占比下降，出现在只提及而不报告使用的企业中。
   abstract_en: |
-    Accountants and clerks rank among the workers most exposed to generative artificial intelligence (AI). Do firms that adopt the technology employ fewer of them? We read the 2022–2025 annual reports of 5,706 Chinese listed firms and identify 159 non-financial firms that first disclosed using generative AI in their own operations in 2025, the year in which open-weight models made in-house deployment cheap. Because listed firms must report their workforce by function, we can compare the finance and administrative staff of these adopters with those of 2,714 firms that disclosed neither internal use nor AI products. Adoption leaves the finance-staff share unchanged: the 2025 estimate is 0.06 percentage points, and the confidence interval rules out declines larger than 2.7% of the pre-adoption mean. The number of finance employees is equally stable. The administrative-staff share and headcount also show no decline, but adopters had been expanding administrative staff faster than non-adopters before adoption, and this relative expansion stopped in 2025; if the earlier trend is extrapolated, a slowdown of up to 10% cannot be ruled out. Firms that adopted in 2023 and 2024 show no decline one to two years later. The disclosures reveal a mismatch between exposure and deployment: firms apply generative AI mainly in production and R&D, and only one of the 159 adopters explicitly applies it to finance or accounting work. In its first year, enterprise adoption of generative AI has not displaced back-office employment.
+    Corporate-report mentions of generative AI are increasingly used to measure firm adoption and are a tempting source for AI policy indicators. Using a large language model (LLM) classification that links every label to a verbatim passage, we separate internal use from plans and AI features in products sold to customers in the 2022–2025 annual reports of 5,706 Chinese listed firms. Of the 2,418 firms mentioning generative AI, only 611 describe internal use; two independent LLM re-codings of 197 early internal users remove another tenth. The 332 adopters we study deploy the technology mainly in production, R&D, and marketing; only 4 report applying it to finance or accounting. Because listed firms report employment by function, we test whether verified adoption reduced the back-office staff most exposed to the technology. For the 2023–2025 adoption cohorts, observed for up to two years, an event study detects no decline in finance or administrative staff shares: 95% confidence intervals exclude declines exceeding about 4% of the pre-adoption mean, and a small rise in the finance share is not robust to differential trends or control-group choice. Dating adoption by first keyword mention instead yields a significant 2.3% decline in the administrative share; a post hoc comparison with never-mentioning firms locates this decline among firms mentioning generative AI without reporting use, not among verified adopters. Keyword measures can thus attribute workforce changes to generative AI in firms that do not report using it; disclosure-based AI indicators should separate internal use from mentions, products, and plans.
   links: {}
 
 - id: "disposition-effect"
@@ -302,6 +304,75 @@
     利用中国家庭金融调查 2023 年和 2025 年数据发现，合格家庭从未申报子女类专项附加扣除的比例约为 45%，自报缴税家庭中约为五分之一且集中于 3% 税率档和低学历者。按调查申报情景计算，减税约为足额申报时的七成（64%—79%），余下减税更集中于高工资者。
   abstract_zh: |
     子女类专项附加扣除须由纳税人申报才能享受，已有微观模拟却普遍假定合格者足额扣除。本文基于中国家庭金融调查2023年和2025年数据，按子女年龄与工资反推的应纳税所得额识别合格家庭，测算其未申报并模拟减税归宿。合格家庭从未申报的比例约为45%。按工资推算，这些家庭的主纳税人都应缴税，但自报去年缴税的仅占约三成，自报零税占两成多，其余近半数未作有效回答。自报缴税家庭约五分之一从未申报，集中于3%税率档和低学历者，与可得减税额关系较弱；自报零税家庭从未申报超六成。有效回答者中，无劳动合同、个体就业和乡村者自报零税均超六成，不在代扣代缴范围者申报与否都无当期减税。只给调查中报告申报过的家庭计入扣除，减税约为足额申报时的七成（64%—79%）；未申报者工资低于申报者，余下减税更集中于高工资者。假定足额申报的模拟可能高估减税规模、低估其集中程度。
+  links: {}
+
+# 2026-12-04 投出《系统科学与数学》（稿号 261190）
+- id: "passive-firesale-contagion"
+  show: true
+  group: "review"
+  stage: "review"
+  order: 10
+  lang: "zh"
+  authors: [cheng, zhang]
+  venue: {en: "Journal of Systems Science and Mathematical Sciences", zh: "系统科学与数学"}
+  tags: [computational]
+  title_en: "Does Passive Investing Amplify Fire-Sale Contagion among Mutual Funds? Evidence from an Active–Passive Dual-Layer Holding Network"
+  title_en_translated: true
+  title_zh: "被动化加剧了公募基金抛售传染吗？——基于主动—被动双层持股网络的分析"
+  summary_en: |
+    Broad-based ETFs pushed market-wide portfolio overlap among Chinese mutual funds above its 2020 active-crowding peak, yet at a common scale the contagion spectral radius in the passive-dominated period (0.118–0.124) is lower than in 2020–2021 (0.160–0.162). Contagion tracks the concentration of active holdings rather than the passive share.
+  summary_zh: |
+    宽基 ETF 把公募基金全市场持股重叠度推到 2020 年主动抱团期之上，但换算到同一规模后，被动主导期的传染谱半径（0.118—0.124）低于 2020—2021 年（0.160—0.162）。传染强度随主动层集中度起落，而非随被动占比变化。
+  abstract_zh: |
+    2024年末，被动基金持有的A股市值首次超过主动权益基金。文章基于2016—2026年21个半年度报告期、903万条公募基金全持仓记录，构建主动—被动双层共同持股网络与多轮抛售传染模型，考察被动化是否加剧了抛售传染。研究发现：宽基ETF将2025年末全市场持股重叠度推高至0.1716，超过2020年末主动抱团期的0.1453；但将持仓换算至同一规模后，被动主导期的传染谱半径为0.118—0.124，低于2020—2021年的0.160—0.162；2026年上半年宽基ETF大额赎回、主动抱团回潮，规模中性谱半径回升至0.149。谱半径随主动层集中度起落，而在固定持股结构、只改变被动占比时变化很小；标定分层反馈参数、改用成交额口径冲击或剔除宽基ETF后，结论不变。理论上，若价格冲击只取决于卖出金额占该股公募持仓的比例，传染强度与持股网络无关；跨层溢出方向只取决于两层规模。在凹价格冲击设定下的模拟中，平准资金集中承接公募重仓股时，每亿元资金约减少0.5亿元损失；全市场按比例承接时，每亿元资金约减少0.27亿元损失。
+  abstract_en: |
+    Passive funds' A-share holdings overtook those of active equity funds in China at the end of 2024. Using 9.03 million complete mutual fund holding records from 21 semi-annual reporting periods (2016–2026), this paper builds an active–passive dual-layer co-holding network and a multi-round fire-sale contagion model to examine whether the rise of passive investing has amplified such contagion. Broad-based ETFs raised market-wide portfolio overlap to 0.1716, exceeding the 0.1453 recorded during the active-crowding period at end-2020. After holdings are rescaled to a common size, however, the spectral radius of the contagion operator in the passive-dominated period is 0.118–0.124, below 0.160–0.162 in 2020–2021; it rebounded to 0.149 in mid-2026, as large redemptions from broad-based ETFs coincided with renewed active crowding. The spectral radius moves with the concentration of active holdings and changes little when only the passive share varies under a fixed holding structure. The comparison holds under calibrated layer-specific feedback, turnover-based price impact, and the exclusion of broad-based ETFs. Analytically, when price impact depends only on the fraction of fund holdings sold, contagion strength does not depend on the holding network, and the direction of cross-layer spillover depends only on the relative size of the two layers. In simulations with concave price impact, concentrated purchases of the largest fund holdings reduce losses by about 0.5 yuan per yuan spent, compared with about 0.27 yuan under pro-rata market-wide support.
+  links: {}
+
+# 2026-12-04 投出《财经论丛》（待给稿号）
+- id: "pension-lockup-patient-capital"
+  show: true
+  group: "review"
+  stage: "review"
+  order: 11
+  lang: "zh"
+  authors: [cheng, zhang]
+  venue: {en: "Collected Essays on Finance and Economics", zh: "财经论丛"}
+  tags: []
+  title_en: "Does Personal Pension Account Lockup Cultivate Patient Capital?"
+  title_en_translated: true
+  title_zh: "个人养老金账户封闭能否培育“耐心资本”？"
+  summary_en: |
+    Within the same index fund, personal-pension Y-shares redeem 4.2 to 7.6 percentage points less per quarter than sibling A-shares, but this removes only a fifth to a third of redemptions. Y-share investors earn 11.55 percentage points a year less than the funds, mainly because money flows in after rallies: the weak link of patient capital is purchases, not redemptions.
+  summary_zh: |
+    同一指数基金内，个人养老金 Y 份额的季度赎回率比 A 份额低 4.2 至 7.6 个百分点，但只削去赎回的两成到三成多；Y 份额投资者的资金加权年化收益比基金净值低 11.55 个百分点，主要因为资金在上涨后集中流入。耐心资本的短板在申购端，而不在赎回端。
+  abstract_zh: |
+    2024年12月个人养老金推开至全国，首批权益类指数基金进入投资名录，其Y份额大多不设最短持有期。本文利用84只指数基金和190只养老目标基金2025—2026年7个季度的份额级数据，在同一母基金内比较Y份额与普通份额的申赎。指数Y份额的季度调整赎回率比同母基金A份额低4.2至7.6个百分点，区间上端相当一部分来自2024年末新设的19只中证A500基金；由于指数基金赎回基数高，这一降幅只削去其赎回的两成到三成多，可赎回养老目标基金则在七成以上。账户内两类Y份额的赎回差距主要与标的收益和波动有关。指数Y份额投资者的资金加权年化收益比基金净值低11.55个百分点，缺口主要来自资金在上涨后集中缴存和申购，赎回反而贡献了约3个百分点。耐心资本的短板在申购端，而不在赎回端。
+  abstract_en: |
+    China extended its personal pension scheme nationwide in December 2024 and admitted equity index funds to the eligible product list; almost none of their Y-shares carry a minimum holding period. Using quarterly share-class data from 2025Q1 to 2026Q3 on 84 index funds and 190 pension target funds, we compare redemptions of Y-shares with those of sibling retail share classes within the same fund. Index Y-shares redeem 4.2 to 7.6 percentage points less per quarter than sibling A-shares; the upper end owes much to 19 CSI A500 funds launched in late 2024, whose A-shares were heavily redeemed during the 2025 rally. Because index funds start from a much higher redemption base, the reduction removes only 21.5 to 35.2 percent of redemptions in index funds, against 71.8 percent in pension target funds whose Y-shares were redeemable during the sample. Within the pension account, the remaining gap between the two types of Y-shares is largely accounted for by underlying returns and volatility. Index Y-share investors earned an annualized dollar-weighted return 11.55 percentage points below the funds' time-weighted return. The gap arises mainly because contributions and purchases concentrated after market rallies; redemptions added about 3 percentage points. The weak link of patient capital lies in purchases rather than redemptions.
+  links: {}
+
+# 2026-12-04 投出《统计与决策》（稿号 2026.12.04.0042）
+- id: "insurance-intentions"
+  show: true
+  group: "review"
+  stage: "review"
+  order: 12
+  lang: "zh"
+  authors: [cheng, zhang]
+  venue: {en: "Statistics & Decision", zh: "统计与决策"}
+  tags: []
+  title_en: "Do Households Follow Through on Insurance Purchase Intentions? Testing Stated Intentions and Reasons for Not Buying Commercial Insurance"
+  title_en_translated: true
+  title_zh: "家庭商业保险购买意愿兑现与未购理由检验——基于CHFS 2023—2025年追踪数据"
+  summary_en: |
+    Tracking the same households in the China Household Finance Survey, we find that stated purchase intentions are a weak signal: more than four-fifths of plans to buy commercial insurance go unfulfilled. Stated reasons for not buying are a strong signal: they persist across waves and match households' later medical reimbursement and out-of-pocket spending.
+  summary_zh: |
+    利用中国家庭金融调查追踪数据发现，购买意愿是弱信号，八成以上的商业保险购买计划落空；未购理由是强信号，跨期高度持续，且与家庭事后的报销比例和自付支出相符。
+  abstract_zh: |
+    问卷中的购买意愿和未购理由常被用来判断商业保险需求，但其可信度很少得到检验。文章利用中国家庭金融调查2023—2025年追踪数据发现：购买意愿是弱信号，八成以上的购险计划落空，有计划家庭的持有优势在加权后明显收窄，落空家庭很少再计划购买；未购理由是强信号，各类理由跨期高度持续，自称“有社保就够”的家庭事后报销比例更高、灾难性自付更少。扩大商业健康保险覆盖面应着力缓解保费、承保和理赔等具体约束。
+  abstract_en: |
+    Survey questions on purchase intentions and reasons for not buying are widely used to gauge demand for commercial insurance, yet whether intentions are fulfilled and whether stated reasons are truthful has rarely been tested. Using the 2023 and 2025 waves of the China Household Finance Survey, this paper follows the same households from statements to behavior. Intentions are a weak signal: planners are more likely to hold insurance two years later, but more than four-fifths of plans go unfulfilled, the gap narrows once sampling weights are applied, and failed planners rarely keep planning. Reasons for not buying are a strong signal: they persist across waves, mostly within the same reason; households that claimed social insurance was sufficient later had higher reimbursement rates and less catastrophic out-of-pocket spending. Expanding coverage depends on easing premium, underwriting and claims constraints rather than stimulating intentions.
   links: {}
 
 # 2026-12-03 隐藏：论文7 已终止单独成文
