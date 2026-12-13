@@ -136,7 +136,7 @@
 - id: "llm-pricing-floors"
   show: true
   group: "review"
-  stage: "review"
+  stage: "revision"
   order: 3
   lang: "en"
   authors: [cheng]
